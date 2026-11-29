@@ -1,0 +1,1 @@
+print("Pharmacie Centrale - Stock v1.0")
