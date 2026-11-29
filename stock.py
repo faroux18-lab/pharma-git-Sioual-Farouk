@@ -1,1 +1,1 @@
-print("Pharmacie Centrale - Stock v1.0(Correctif + Alerte)")
+print("Pharmacie Centrale - Stock v2 (Correctif + Alerte)")
